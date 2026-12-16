@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "rooms": {
+      "$code": {
+        ".read": "$code.matches(/^[A-Z0-9]{4}$/)",
+        ".write": "$code.matches(/^[A-Z0-9]{4}$/)",
+        "players": {
+          "$pid": {
+            ".validate": "newData.child('n').isString() && newData.child('n').val().length <= 16 && newData.child('c').isString() && newData.child('c').val().length <= 9 && newData.child('k').isString() && newData.child('b').isString() && newData.child('b').val().length <= 1500"
+          }
+        }
+      }
+    }
+  }
+}

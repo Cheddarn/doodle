@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "public": "docs",
+    "ignore": ["**/.*"],
+    "headers": [
+      { "source": "**/*.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+    ]
+  },
+  "database": {
+    "rules": "database.rules.json"
+  }
+}
