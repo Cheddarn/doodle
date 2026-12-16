@@ -47,7 +47,9 @@ Your Firebase config is already in `docs/config.js`. Then:
 1. **Publish the database rules (once).** Firebase console > Build > Realtime Database > **Rules** tab. Replace everything with the contents of `database.rules.json` and press **Publish**. Without this, creating a room fails with "Firebase refused access".
 2. **Turn on GitHub Pages.** In this repo on GitHub: **Settings > Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch **main**, folder **/docs**, and press **Save**. About a minute later the game is live at **https://cheddarn.github.io/doodle/**.
 
-Open that address, press **Create room**, and send friends the 4-letter code or the invite link. Prefer Firebase Hosting? With Node.js on a computer: `npm install -g firebase-tools`, `firebase login`, then `firebase deploy` in this folder (it also uploads the database rules).
+Open that address, press **Create room**, and send friends the 4-letter code or the invite link.
+
+**On Vercel instead?** Import this repo and deploy: `vercel.json` already tells Vercel to serve the `docs` folder, so no settings are needed. Prefer Firebase Hosting? With Node.js on a computer: `npm install -g firebase-tools`, `firebase login`, then `firebase deploy` in this folder (it also uploads the database rules).
 
 Note: a GitHub Pages site is public, and GitHub only offers Pages for private repos on paid plans.
 
